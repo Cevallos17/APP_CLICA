@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "411178426220",
+    "project_id": "appclica",
+    "storage_bucket": "appclica.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411178426220:android:6a9d02f2c6f474a6165d49",
+        "android_client_info": {
+          "package_name": "com.example.app_clica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABcLeZMraKJ0RIPRZdo20DRAAQ-UqEn9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
